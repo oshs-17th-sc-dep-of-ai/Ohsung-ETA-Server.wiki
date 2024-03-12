@@ -59,4 +59,4 @@
 
 ## 기타 참고 자료
 
-- [테이블 스키마](#테이블_스키마)
+- [테이블 스키마](https://github.com/oshs-17th-sc-dep-of-ai/Ohsung-ETA-Server/wiki/%EA%B8%B0%ED%83%80:-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%8A%A4%ED%82%A4%EB%A7%88)
