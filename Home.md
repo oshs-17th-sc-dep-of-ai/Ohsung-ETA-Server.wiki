@@ -1,3 +1,116 @@
+Markdown prac
+===============
+
+Text Format
+-----------
+```
+1. _italics_
+2. **bold**
+3. **_bold and italics_**
+```
+_italics_  
+**bold**  
+**_bold and italics_**  
+
+Header
+------
+```
+### Header three
+#### Header four
+##### Header five
+###### Header six
+```
+### Header three
+#### Header four
+##### Header five
+###### Header six  
+
+Links
+-----
+```
+[**Tutorial**(markdown)](markdowntutorial.com)
+Email: <os22_10517@g.cnees.kr>
+```
+[**Tutorial**(markdown)](markdowntutorial.com)  
+Email: <os22_10517@g.cnees.kr>  
+
+Images
+------
+```
+<img src="/path/to/image.png" width="40%" height="30%" title="px size" alt="Github"></img>
+```
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Font_Awesome_5_brands_github.svg/1200px-Font_Awesome_5_brands_github.svg.png" width="40%" height="30%" title="px size" alt="Github"></img>  
+
+Blockquotes
+-----------
+```
+> That's the standard for those who have experienced the original work.
+```
+> That's the standard for those who have experienced the original work.
+
+Lists
+-----
+```
+* Programing Language
+  * _Can Use_
+    * Python
+    * C
+    * Java
+  * _Want To Learn_
+    * TypeScript
+    * HTML / CSS
+    * Etc..
+```
+* Programing Language
+  * _Can Use_
+    * Python
+    * C
+    * Java
+  * _Want To Learn_
+    * TypeScript
+    * HTML / CSS
+    * Etc..
+
+Break
+-----
+### _Hard Break_
+```
+Hard
+Break
+
+Test
+```
+Hard
+Break
+
+Test
+### _Soft Break_
+( 0 = " " )
+```
+Soft00
+break00
+test
+```
+Soft  
+break  
+test
+
+Use special
+-----------
+### "\\"
+```
+* None backslash
+
+\* Backslash
+### None backslash
+\### Backslash
+```
+* None backslash
+
+\* Backslash
+### None backslash
+\### Backslash
+
 # API 문서
 ## 전체 루트 구조
 ```md
@@ -54,6 +167,7 @@
 ### board
 
 - `write | POST` : 새로운 게시글 작성  
+
     **성공 시**  
       `200` 반환  
     
@@ -62,6 +176,7 @@
       `403` : 게시글을 쓸 권한이 없을 경우  
     
 - `<board_id> | GET` : 최근 올라온 게시글 목록을 가져옴  
+
     **성공 시**  
       `200` 반환  
     
@@ -77,6 +192,7 @@
     **하위 루트**  
     - `<post_id>`
         - `GET` : 게시글 가져오기  
+
             **성공 시**  
               `200` 반환
             
@@ -84,6 +200,7 @@
               `404` : 게시글이 존재하지 않을 경우
             
         - `PATCH` : 게시글 수정
+
             **성공 시**  
               `200` 반환
             
@@ -92,6 +209,7 @@
               `404` : 게시글이 존재하지 않을 경우  
             
         - `DELETE` : 게시글 삭제  
+
             **성공 시**  
               `200` 반환
             
@@ -101,6 +219,7 @@
             
         
     - `popular | GET` : 인기순으로 게시글 목록 가져오기
+
         **성공 시**  
           `200` 반환
         
